@@ -1,0 +1,13 @@
+{
+  "spaceId": "your_space_id_here",
+  "environmentId": "master",
+  "renameDefaultTo": {
+    "code": "new-locale-code",
+    "name": "New Locale Name"
+  },
+  "createNewDefault": {
+    "code": "old-locale-code",
+    "name": "Old Locale Name"
+  },
+  "makeNewDefaultOptional": true
+}

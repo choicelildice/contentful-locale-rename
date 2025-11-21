@@ -1,0 +1,16 @@
+{
+  "name": "uss-contentful-localization-fix",
+  "version": "1.0.0",
+  "description": "Script to fix USS Contentful space localization mismatch",
+  "main": "fix-uss-localization.js",
+  "scripts": {
+    "migrate": "node fix-uss-localization.js",
+    "dry-run": "echo 'Dry run mode not yet implemented. Review the script before running.'"
+  },
+  "keywords": ["contentful", "migration", "localization"],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "contentful-management": "^11.41.3"
+  }
+}
